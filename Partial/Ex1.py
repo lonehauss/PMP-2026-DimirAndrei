@@ -56,3 +56,5 @@ log_prob_b, path_b = modelb.decode(obs_b, algorithm="viterbi")
 print("b)")
 print([states[i] for i in path_b])
 print("log P =", log_prob_b, "  P =", np.exp(log_prob_b))
+
+#b prezice acelasi path dar cu probabilitate comuna mai mare
